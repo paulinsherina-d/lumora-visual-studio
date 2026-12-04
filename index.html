@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMORA | Photography & Visual Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <h1>LUMORA</h1>
+        <div class="loader-line"></div>
+        <p>CAPTURING MOMENTS</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <a href="#home" class="logo">LUMORA<span>.</span></a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="#home" class="nav-link active">Home</a>
+
+            <a href="#gallery" class="nav-link">Gallery</a>
+
+            <a href="#categories" class="nav-link">Categories</a>
+
+            <a href="#stories" class="nav-link">Stories</a>
+
+            <a href="#about" class="nav-link">About</a>
+
+        </nav>
+
+        <a href="#gallery" class="nav-button">Explore Photos <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <div class="menu-icon" id="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </header>
+
+
+    <!-- PAGE 1 : HOME -->
+    <section class="home page" id="home">
+
+        <div class="home-background"></div>
+
+        <div class="home-overlay"></div>
+
+        <div class="home-content reveal">
+
+            <p class="small-heading">THE ART OF SEEING</p>
+
+            <h1>
+                Every Picture<br>
+                Tells a <span>Story.</span>
+            </h1>
+
+            <p class="home-description">
+                Discover the beauty of the world through
+                extraordinary photography, timeless moments
+                and unforgettable visual experiences.
+            </p>
+
+            <div class="home-buttons">
+
+                <a href="#gallery" class="primary-btn">
+                    Explore Gallery <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover More
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="home-bottom">
+
+            <span>01 / 05</span>
+
+            <span>PHOTOGRAPHY · ART · STORIES</span>
+
+            <a href="#gallery">SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down"></i></a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2 : GALLERY -->
+    <section class="gallery page section-padding" id="gallery">
+
+        <div class="section-heading reveal">
+
+            <div>
+                <p class="small-heading">A WORLD THROUGH OUR LENS</p>
+                <h2>Selected <span>Frames.</span></h2>
+            </div>
+
+            <p>
+                A collection of beautiful moments,
+                captured from different corners of the world.
+            </p>
+
+        </div>
+
+
+        <!-- GALLERY FILTERS -->
+        <div class="gallery-filters reveal">
+
+            <button class="filter-btn active" data-filter="all">All Photos</button>
+
+            <button class="filter-btn" data-filter="nature">Nature</button>
+
+            <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+
+            <button class="filter-btn" data-filter="portrait">Portraits</button>
+
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+
+            <button class="filter-btn" data-filter="travel">Travel</button>
+
+        </div>
+
+
+        <!-- GALLERY IMAGES -->
+        <div class="gallery-grid">
+
+            <div class="gallery-item tall reveal" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Beautiful mountain lake">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Silent Mountains</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="wildlife">
+                <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=900" alt="Wild elephant">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Wild Freedom</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Portrait photography">
+                <div class="image-info">
+                    <span>PORTRAIT</span>
+                    <h3>Human Emotions</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item wide reveal" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Modern architecture">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>Modern Geometry</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Travel landscape">
+                <div class="image-info">
+                    <span>TRAVEL</span>
+                    <h3>Into The Unknown</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Green forest">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Forest Dreams</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item tall reveal" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Snow mountain">
+                <div class="image-info">
+                    <span>TRAVEL</span>
+                    <h3>Beyond The Peaks</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="wildlife">
+                <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=900" alt="Wild animal">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Into The Wild</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900" alt="Sunrise landscape">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Golden Sunrise</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=900" alt="Portrait of man">
+                <div class="image-info">
+                    <span>PORTRAIT</span>
+                    <h3>Natural Expressions</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="gallery-note">A SMALL COLLECTION OF ENDLESS BEAUTY.</p>
+
+    </section>
+
+
+    <!-- PAGE 3 : CATEGORIES -->
+    <section class="categories page section-padding" id="categories">
+
+        <div class="section-heading reveal">
+
+            <div>
+                <p class="small-heading">EXPLORE BY INTEREST</p>
+                <h2>Discover <span>Collections.</span></h2>
+            </div>
+
+            <p>
+                Different perspectives. Different emotions.
+                One beautiful world.
+            </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="PIC1.jpg" alt="Nature">
+                <div class="category-overlay">
+                    <span>01</span>
+                    <h3>Nature</h3>
+                    <p>Explore the beauty of earth</p>
+                </div>
+            </a>
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=900" alt="Wildlife">
+                <div class="category-overlay">
+                    <span>02</span>
+                    <h3>Wildlife</h3>
+                    <p>Life in its natural form</p>
+                </div>
+            </a>
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Portrait">
+                <div class="category-overlay">
+                    <span>03</span>
+                    <h3>Portraits</h3>
+                    <p>Stories behind every face</p>
+                </div>
+            </a>
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Architecture">
+                <div class="category-overlay">
+                    <span>04</span>
+                    <h3>Architecture</h3>
+                    <p>Art within structures</p>
+                </div>
+            </a>
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Travel">
+                <div class="category-overlay">
+                    <span>05</span>
+                    <h3>Travel</h3>
+                    <p>Discover the unknown</p>
+                </div>
+            </a>
+
+            <a href="#gallery" class="category-card reveal">
+                <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900" alt="City">
+                <div class="category-overlay">
+                    <span>06</span>
+                    <h3>Street</h3>
+                    <p>Everyday extraordinary moments</p>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 4 : STORIES -->
+    <section class="stories page section-padding" id="stories">
+
+        <div class="section-heading reveal">
+
+            <div>
+                <p class="small-heading">BEHIND THE LENS</p>
+                <h2>Visual <span>Stories.</span></h2>
+            </div>
+
+            <p>
+                Every photograph captures a moment.
+                Every moment has a story to tell.
+            </p>
+
+        </div>
+
+
+        <div class="story-container">
+
+            <article class="story-card reveal">
+
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1200" alt="Mountain adventure">
+                    <span>01 / ADVENTURE</span>
+                </div>
+
+                <div class="story-content">
+                    <p>THE BEAUTY OF EXPLORATION</p>
+                    <h3>Where The Mountains Meet The Sky</h3>
+                    <p>
+                        A journey through breathtaking landscapes,
+                        peaceful mountains and unforgettable horizons.
+                    </p>
+                    <a href="#gallery">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </article>
+
+
+            <article class="story-card reverse reveal">
+
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1200" alt="Golden sunrise">
+                    <span>02 / NATURE</span>
+                </div>
+
+                <div class="story-content">
+                    <p>THE MAGIC OF LIGHT</p>
+                    <h3>Chasing The Golden Hour</h3>
+                    <p>
+                        The magical moments when sunlight paints
+                        the world with unforgettable colours.
+                    </p>
+                    <a href="#gallery">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </article>
+
+
+            <article class="story-card reveal">
+
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1200" alt="Forest photography">
+                    <span>03 / WILDERNESS</span>
+                </div>
+
+                <div class="story-content">
+                    <p>THE WORLD OF NATURE</p>
+                    <h3>Into The Heart Of The Forest</h3>
+                    <p>
+                        Discover the hidden beauty of nature
+                        through the colours, textures and life of forests.
+                    </p>
+                    <a href="#gallery">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 5 : ABOUT -->
+    <section class="about page section-padding" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image reveal">
+
+                <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=1000" alt="Photographer holding camera">
+
+                <div class="about-image-caption">
+                    <span>THE ART OF CAPTURING LIFE</span>
+                </div>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <p class="small-heading">OUR CREATIVE JOURNEY</p>
+
+                <h2>Photography is<br>the art of <span>feeling.</span></h2>
+
+                <p>
+                    Welcome to LUMORA, a visual destination
+                    created for people who appreciate beauty,
+                    creativity and the magic of photography.
+                </p>
+
+                <p>
+                    We believe that a photograph is more than
+                    just an image. It is a memory, an emotion
+                    and a story that lasts forever.
+                </p>
+
+                <div class="about-stats">
+
+                    <div>
+                        <h3>500+</h3>
+                        <span>Photographs</span>
+                    </div>
+
+                    <div>
+                        <h3>06</h3>
+                        <span>Collections</span>
+                    </div>
+
+                    <div>
+                        <h3>100%</h3>
+                        <span>Creativity</span>
+                    </div>
+
+                </div>
+
+                <a href="#home" class="primary-btn">
+                    Back To Top <i class="fa-solid fa-arrow-up"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="#home" class="logo">LUMORA<span>.</span></a>
+                <p>Capturing moments. Creating memories.</p>
+            </div>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 LUMORA Photography. All Rights Reserved.</p>
+
+            <p>DESIGNED WITH CREATIVITY.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightbox-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="lightbox-prev" id="lightbox-prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <img src="" alt="Enlarged photograph" id="lightbox-img">
+
+        <button class="lightbox-next" id="lightbox-next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
